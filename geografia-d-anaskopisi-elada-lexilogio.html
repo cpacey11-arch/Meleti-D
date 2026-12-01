@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Βασικό λεξιλόγιο – Ελλάδα, η χώρα μας (Γεωγραφία Δ΄)</title>
+<style>
+:root{
+  --bg:#e9eee6; --card:#ffffff; --ink:#1f2a1d; --muted:#4d5a4a; --line:#c5cfc0;
+  --green:#3f6b1a; --green-d:#2f5212; --orange:#c2622a; --orange-bg:#fbeee3;
+  --ok:#1d7a3e; --ok-bg:#e5f4ea; --bad:#b3261e; --bad-bg:#fcebe9; --shown:#7a5210; --warn-bg:#fff4d6;
+}
+*{box-sizing:border-box}
+html{font-size:21px}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.55;font-family:"Segoe UI","Noto Sans","Helvetica Neue",Roboto,Arial,sans-serif}
+header{background:var(--green);color:#fff;padding:1.4rem 1rem 1.6rem}
+.wrap{max-width:900px;margin:0 auto}
+.brand{display:flex;gap:1rem;align-items:center}
+.globe{flex:none;width:4.2rem;height:4.2rem;border-radius:50%;background:var(--green-d);border:.28rem solid #f0b27a;display:grid;place-items:center}
+.globe svg{width:2.4rem;height:2.4rem}
+h1{margin:0;font-size:1.5rem;line-height:1.25}
+.sub{margin:.25rem 0 0;font-size:1rem;opacity:.93}
+.intro{margin:1.1rem 0 0;font-size:1.02rem;max-width:36rem}
+.progress{position:sticky;top:0;z-index:5;background:#f9fbf8;border-bottom:2px solid var(--line);padding:.55rem 1rem}
+.progress .wrap{display:flex;align-items:center;gap:1rem}
+.track{flex:1;height:.9rem;background:#dfe5db;border-radius:1rem;overflow:hidden}
+#fill{height:100%;width:0;background:var(--ok);transition:width .35s ease}
+#score{font-weight:700;white-space:nowrap}
+main{padding:1.2rem 1rem 2rem}
+.part{background:var(--card);border-left:.5rem solid var(--orange);border-radius:.4rem;padding:1.1rem 1.2rem 1.2rem;margin:0 auto 1.4rem;max-width:900px;box-shadow:0 1px 2px rgba(20,40,20,.08)}
+.part.optional{border-left-color:#8a96a6}
+h2{margin:0;font-size:1.2rem;line-height:1.35}
+.roman{display:inline-block;background:var(--orange);color:#fff;border-radius:.35rem;padding:0 .55rem;margin-right:.4rem;font-weight:700}
+.optional .roman{background:#6b7787}
+.task{margin:.7rem 0 .9rem;color:var(--muted);font-size:.95rem}
+.row{display:grid;grid-template-columns:2rem 1fr minmax(14rem,19rem);gap:.4rem .9rem;align-items:center;padding:.7rem .6rem;border:2px solid var(--line);border-radius:.4rem;margin-bottom:.6rem;background:#fff}
+.row .num{width:2rem;height:2rem;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem}
+.def{margin:0;font-size:1.02rem}
+select{font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:2px solid #6b7a66;border-radius:.4rem;padding:.4rem .5rem;width:100%}
+.row.ok{border-color:var(--ok);background:var(--ok-bg)}
+.row.bad{border-color:var(--bad);background:var(--bad-bg)}
+.row.shown{border-color:var(--shown);background:#fbf3e2}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.8rem}
+.btn{font:inherit;font-size:1rem;font-weight:700;border:0;border-radius:.45rem;padding:.6rem 1.3rem;background:var(--green);color:#fff;cursor:pointer}
+.btn:hover{background:var(--green-d)}
+.btn.ghost{background:#fff;color:var(--green);border:2px solid var(--green)}
+.btn.ghost:hover{background:#f0f6ea}
+button:focus-visible,select:focus-visible{outline:3px solid #1b5fd1;outline-offset:2px}
+.fb{margin:.7rem 0 0;font-size:1rem;font-weight:600}
+.fb.ok{color:var(--ok)} .fb.bad{color:var(--bad)} .fb.warn{color:#6b4b00;background:var(--warn-bg);padding:.4rem .7rem;border-radius:.35rem} .fb.shown{color:var(--shown)}
+.finish{max-width:900px;margin:0 auto 1rem;display:flex;flex-wrap:wrap;gap:.7rem}
+#summary{max-width:900px;margin:.8rem auto 0;font-weight:700;font-size:1.1rem}
+footer{text-align:center;padding:1.2rem 1rem 2rem;color:var(--muted);font-size:.9rem}
+@media (max-width:700px){html{font-size:19px}.row{grid-template-columns:2rem 1fr}.row select{grid-column:1 / -1}.part{padding:.9rem .8rem 1rem}}
+@media (prefers-reduced-motion:reduce){#fill{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="globe" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none" stroke="#fbe3cc" stroke-width="3" stroke-linecap="round"><circle cx="24" cy="24" r="19"/><ellipse cx="24" cy="24" rx="8" ry="19"/><path d="M5 24h38M8 14h32M8 34h32"/></svg>
+      </div>
+      <div>
+        <h1>Ελλάδα – η χώρα μας: Βασικό λεξιλόγιο</h1>
+        <p class="sub">Γεωγραφία Δ΄ Τάξης – Ανασκόπηση – Ταίριαξε κάθε λέξη με την εξήγησή της</p>
+      </div>
+    </div>
+    <p class="intro">Διάβασε προσεκτικά κάθε εξήγηση και διάλεξε τη λέξη που της ταιριάζει. Όταν τελειώσεις ένα μέρος, πάτα «Έλεγχος».</p>
+  </div>
+</header>
+<div class="progress"><div class="wrap"><div class="track" aria-hidden="true"><div id="fill"></div></div><div id="score">Σωστά: 0 από 21</div></div></div>
+<main>
+
+<section class="part" data-total="10" data-opt="0" aria-labelledby="pA">
+  <h2 id="pA"><span class="roman">Α΄ Μέρος</span> Χάρτες και χώρα</h2>
+  <p class="task">Διάβασε κάθε εξήγηση και διάλεξε τη λέξη που ταιριάζει. Κάθε λέξη ταιριάζει σε μία μόνο εξήγηση.</p>
+  
+    <div class="row" data-a="8">
+      <span class="num" aria-hidden="true">1</span>
+      <p class="def">Το πλαίσιο σε έναν χάρτη που εξηγεί τι σημαίνουν τα χρώματα και τα σύμβολά του.</p>
+      <select aria-label="Λέξη για την εξήγηση 1"><option value="">— διάλεξε λέξη —</option><option value="0">ανάγλυφος χάρτης (πρόπλασμα)</option><option value="1">γεωγραφικά διαμερίσματα</option><option value="2">γεωμορφολογικός χάρτης</option><option value="3">ηπειρωτική Ελλάδα</option><option value="4">νησιωτική Ελλάδα</option><option value="5">νομοί</option><option value="6">πολιτικός χάρτης</option><option value="7">πρωτεύουσα</option><option value="8">υπόμνημα</option><option value="9">φυσικά όρια</option></select>
+    </div>
+    <div class="row" data-a="0">
+      <span class="num" aria-hidden="true">2</span>
+      <p class="def">Χάρτης που δεν είναι επίπεδος: το έδαφος φαίνεται ανάγλυφο, με τα βουνά ψηλότερα και τις πεδιάδες χαμηλότερα.</p>
+      <select aria-label="Λέξη για την εξήγηση 2"><option value="">— διάλεξε λέξη —</option><option value="0">ανάγλυφος χάρτης (πρόπλασμα)</option><option value="1">γεωγραφικά διαμερίσματα</option><option value="2">γεωμορφολογικός χάρτης</option><option value="3">ηπειρωτική Ελλάδα</option><option value="4">νησιωτική Ελλάδα</option><option value="5">νομοί</option><option value="6">πολιτικός χάρτης</option><option value="7">πρωτεύουσα</option><option value="8">υπόμνημα</option><option value="9">φυσικά όρια</option></select>
+    </div>
+    <div class="row" data-a="5">
+      <span class="num" aria-hidden="true">3</span>
+      <p class="def">Οι μικρότερες περιοχές στις οποίες χωρίσαμε τα γεωγραφικά διαμερίσματα.</p>
+      <select aria-label="Λέξη για την εξήγηση 3"><option value="">— διάλεξε λέξη —</option><option value="0">ανάγλυφος χάρτης (πρόπλασμα)</option><option value="1">γεωγραφικά διαμερίσματα</option><option value="2">γεωμορφολογικός χάρτης</option><option value="3">ηπειρωτική Ελλάδα</option><option value="4">νησιωτική Ελλάδα</option><option value="5">νομοί</option><option value="6">πολιτικός χάρτης</option><option value="7">πρωτεύουσα</option><option value="8">υπόμνημα</option><option value="9">φυσικά όρια</option></select>
+    </div>
+    <div class="row" data-a="2">
+      <span class="num" aria-hidden="true">4</span>
+      <p class="def">Χάρτης που δείχνει τις μορφές του εδάφους, δηλαδή τα βουνά, τις πεδιάδες και τις θάλασσες, συνήθως με διαφορετικά χρώματα.</p>
+      <select aria-label="Λέξη για την εξήγηση 4"><option value="">— διάλεξε λέξη —</option><option value="0">ανάγλυφος χάρτης (πρόπλασμα)</option><option value="1">γεωγραφικά διαμερίσματα</option><option value="2">γεωμορφολογικός χάρτης</option><option value="3">ηπειρωτική Ελλάδα</option><option value="4">νησιωτική Ελλάδα</option><option value="5">νομοί</option><option value="6">πολιτικός χάρτης</option><option value="7">πρωτεύουσα</option><option value="8">υπόμνημα</option><option value="9">φυσικά όρια</option></select>
+    </div>
+    <div class="row" data-a="6">
+      <span class="num" aria-hidden="true">5</span>
+      <p class="def">Χάρτης που δείχνει τα όρια των χωρών ή των περιοχών, τις πόλεις και τις πρωτεύουσες.</p>
+      <select aria-label="Λέξη για την εξήγηση 5"><option value="">— διάλεξε λέξη —</option><option value="0">ανάγλυφος χάρτης (πρόπλασμα)</option><option value="1">γεωγραφικά διαμερίσματα</option><option value="2">γεωμορφολογικός χάρτης</option><option value="3">ηπειρωτική Ελλάδα</option><option value="4">νησιωτική Ελλάδα</option><option value="5">νομοί</option><option value="6">πολιτικός χάρτης</option><option value="7">πρωτεύουσα</option><option value="8">υπόμνημα</option><option value="9">φυσικά όρια</option></select>
+    </div>
+    <div class="row" data-a="9">
+      <span class="num" aria-hidden="true">6</span>
+      <p class="def">Τα όρια που φτιάχνει η ίδια η φύση και χωρίζουν μια περιοχή από μια άλλη, π.χ. βουνά, ποτάμια, θάλασσες.</p>
+      <select aria-label="Λέξη για την εξήγηση 6"><option value="">— διάλεξε λέξη —</option><option value="0">ανάγλυφος χάρτης (πρόπλασμα)</option><option value="1">γεωγραφικά διαμερίσματα</option><option value="2">γεωμορφολογικός χάρτης</option><option value="3">ηπειρωτική Ελλάδα</option><option value="4">νησιωτική Ελλάδα</option><option value="5">νομοί</option><option value="6">πολιτικός χάρτης</option><option value="7">πρωτεύουσα</option><option value="8">υπόμνημα</option><option value="9">φυσικά όρια</option></select>
+    </div>
+    <div class="row" data-a="4">
+      <span class="num" aria-hidden="true">7</span>
+      <p class="def">Τα νησιά του Αιγαίου Πελάγους, τα νησιά του Ιονίου Πελάγους και η Κρήτη.</p>
+      <select aria-label="Λέξη για την εξήγηση 7"><option value="">— διάλεξε λέξη —</option><option value="0">ανάγλυφος χάρτης (πρόπλασμα)</option><option value="1">γεωγραφικά διαμερίσματα</option><option value="2">γεωμορφολογικός χάρτης</option><option value="3">ηπειρωτική Ελλάδα</option><option value="4">νησιωτική Ελλάδα</option><option value="5">νομοί</option><option value="6">πολιτικός χάρτης</option><option value="7">πρωτεύουσα</option><option value="8">υπόμνημα</option><option value="9">φυσικά όρια</option></select>
+    </div>
+    <div class="row" data-a="3">
+      <span class="num" aria-hidden="true">8</span>
+      <p class="def">Το μέρος της χώρας μας που βρίσκεται στη στεριά: Θράκη, Μακεδονία, Ήπειρος, Θεσσαλία, Στερεά Ελλάδα και Πελοπόννησος.</p>
+      <select aria-label="Λέξη για την εξήγηση 8"><option value="">— διάλεξε λέξη —</option><option value="0">ανάγλυφος χάρτης (πρόπλασμα)</option><option value="1">γεωγραφικά διαμερίσματα</option><option value="2">γεωμορφολογικός χάρτης</option><option value="3">ηπειρωτική Ελλάδα</option><option value="4">νησιωτική Ελλάδα</option><option value="5">νομοί</option><option value="6">πολιτικός χάρτης</option><option value="7">πρωτεύουσα</option><option value="8">υπόμνημα</option><option value="9">φυσικά όρια</option></select>
+    </div>
+    <div class="row" data-a="7">
+      <span class="num" aria-hidden="true">9</span>
+      <p class="def">Η κύρια πόλη μιας χώρας ή ενός νομού, όπου βρίσκονται οι κεντρικές υπηρεσίες και η διοίκηση.</p>
+      <select aria-label="Λέξη για την εξήγηση 9"><option value="">— διάλεξε λέξη —</option><option value="0">ανάγλυφος χάρτης (πρόπλασμα)</option><option value="1">γεωγραφικά διαμερίσματα</option><option value="2">γεωμορφολογικός χάρτης</option><option value="3">ηπειρωτική Ελλάδα</option><option value="4">νησιωτική Ελλάδα</option><option value="5">νομοί</option><option value="6">πολιτικός χάρτης</option><option value="7">πρωτεύουσα</option><option value="8">υπόμνημα</option><option value="9">φυσικά όρια</option></select>
+    </div>
+    <div class="row" data-a="1">
+      <span class="num" aria-hidden="true">10</span>
+      <p class="def">Οι εννέα μικρότερες περιοχές στις οποίες χωρίζεται η Ελλάδα.</p>
+      <select aria-label="Λέξη για την εξήγηση 10"><option value="">— διάλεξε λέξη —</option><option value="0">ανάγλυφος χάρτης (πρόπλασμα)</option><option value="1">γεωγραφικά διαμερίσματα</option><option value="2">γεωμορφολογικός χάρτης</option><option value="3">ηπειρωτική Ελλάδα</option><option value="4">νησιωτική Ελλάδα</option><option value="5">νομοί</option><option value="6">πολιτικός χάρτης</option><option value="7">πρωτεύουσα</option><option value="8">υπόμνημα</option><option value="9">φυσικά όρια</option></select>
+    </div>
+  <div class="actions">
+    <button type="button" class="btn check">Έλεγχος</button>
+    <button type="button" class="btn ghost show" hidden>Δείξε τις σωστές απαντήσεις</button>
+  </div>
+  <p class="fb" role="status" aria-live="polite"></p>
+</section>
+
+<section class="part" data-total="11" data-opt="0" aria-labelledby="pB">
+  <h2 id="pB"><span class="roman">Β΄ Μέρος</span> Ο τόπος μας και οι άνθρωποι</h2>
+  <p class="task">Διάβασε κάθε εξήγηση και διάλεξε τη λέξη που ταιριάζει. Κάθε λέξη ταιριάζει σε μία μόνο εξήγηση.</p>
+  
+    <div class="row" data-a="9">
+      <span class="num" aria-hidden="true">1</span>
+      <p class="def">Οργανισμοί που εξυπηρετούν τους πολίτες, π.χ. το δημαρχείο, το ταχυδρομείο, το νοσοκομείο.</p>
+      <select aria-label="Λέξη για την εξήγηση 1"><option value="">— διάλεξε λέξη —</option><option value="0">αξιοθέατα</option><option value="1">ασχολίες</option><option value="2">καιρός</option><option value="3">καλλιέργειες</option><option value="4">κλίμα</option><option value="5">οικισμοί</option><option value="6">πόλεις</option><option value="7">προϊόντα</option><option value="8">τοπική ιστορία</option><option value="9">υπηρεσίες</option><option value="10">χωριά</option></select>
+    </div>
+    <div class="row" data-a="2">
+      <span class="num" aria-hidden="true">2</span>
+      <p class="def">Η κατάσταση της ατμόσφαιρας σε ένα μέρος και σε μια συγκεκριμένη στιγμή, π.χ. ηλιοφάνεια, βροχή, άνεμος.</p>
+      <select aria-label="Λέξη για την εξήγηση 2"><option value="">— διάλεξε λέξη —</option><option value="0">αξιοθέατα</option><option value="1">ασχολίες</option><option value="2">καιρός</option><option value="3">καλλιέργειες</option><option value="4">κλίμα</option><option value="5">οικισμοί</option><option value="6">πόλεις</option><option value="7">προϊόντα</option><option value="8">τοπική ιστορία</option><option value="9">υπηρεσίες</option><option value="10">χωριά</option></select>
+    </div>
+    <div class="row" data-a="4">
+      <span class="num" aria-hidden="true">3</span>
+      <p class="def">Ο καιρός που επικρατεί σε μια περιοχή στη διάρκεια πολλών χρόνων.</p>
+      <select aria-label="Λέξη για την εξήγηση 3"><option value="">— διάλεξε λέξη —</option><option value="0">αξιοθέατα</option><option value="1">ασχολίες</option><option value="2">καιρός</option><option value="3">καλλιέργειες</option><option value="4">κλίμα</option><option value="5">οικισμοί</option><option value="6">πόλεις</option><option value="7">προϊόντα</option><option value="8">τοπική ιστορία</option><option value="9">υπηρεσίες</option><option value="10">χωριά</option></select>
+    </div>
+    <div class="row" data-a="5">
+      <span class="num" aria-hidden="true">4</span>
+      <p class="def">Τα μέρη όπου κατοικούν άνθρωποι, δηλαδή οι πόλεις και τα χωριά.</p>
+      <select aria-label="Λέξη για την εξήγηση 4"><option value="">— διάλεξε λέξη —</option><option value="0">αξιοθέατα</option><option value="1">ασχολίες</option><option value="2">καιρός</option><option value="3">καλλιέργειες</option><option value="4">κλίμα</option><option value="5">οικισμοί</option><option value="6">πόλεις</option><option value="7">προϊόντα</option><option value="8">τοπική ιστορία</option><option value="9">υπηρεσίες</option><option value="10">χωριά</option></select>
+    </div>
+    <div class="row" data-a="7">
+      <span class="num" aria-hidden="true">5</span>
+      <p class="def">Αυτά που παράγουν ή φτιάχνουν οι άνθρωποι για να τα χρησιμοποιήσουν ή να τα πουλήσουν, π.χ. λάδι, τυρί.</p>
+      <select aria-label="Λέξη για την εξήγηση 5"><option value="">— διάλεξε λέξη —</option><option value="0">αξιοθέατα</option><option value="1">ασχολίες</option><option value="2">καιρός</option><option value="3">καλλιέργειες</option><option value="4">κλίμα</option><option value="5">οικισμοί</option><option value="6">πόλεις</option><option value="7">προϊόντα</option><option value="8">τοπική ιστορία</option><option value="9">υπηρεσίες</option><option value="10">χωριά</option></select>
+    </div>
+    <div class="row" data-a="3">
+      <span class="num" aria-hidden="true">6</span>
+      <p class="def">Τα φυτά που φυτεύουν και φροντίζουν οι άνθρωποι στα χωράφια τους.</p>
+      <select aria-label="Λέξη για την εξήγηση 6"><option value="">— διάλεξε λέξη —</option><option value="0">αξιοθέατα</option><option value="1">ασχολίες</option><option value="2">καιρός</option><option value="3">καλλιέργειες</option><option value="4">κλίμα</option><option value="5">οικισμοί</option><option value="6">πόλεις</option><option value="7">προϊόντα</option><option value="8">τοπική ιστορία</option><option value="9">υπηρεσίες</option><option value="10">χωριά</option></select>
+    </div>
+    <div class="row" data-a="0">
+      <span class="num" aria-hidden="true">7</span>
+      <p class="def">Μέρη που αξίζει να επισκεφτούμε και να δούμε, π.χ. μνημεία, μουσεία, όμορφα τοπία.</p>
+      <select aria-label="Λέξη για την εξήγηση 7"><option value="">— διάλεξε λέξη —</option><option value="0">αξιοθέατα</option><option value="1">ασχολίες</option><option value="2">καιρός</option><option value="3">καλλιέργειες</option><option value="4">κλίμα</option><option value="5">οικισμοί</option><option value="6">πόλεις</option><option value="7">προϊόντα</option><option value="8">τοπική ιστορία</option><option value="9">υπηρεσίες</option><option value="10">χωριά</option></select>
+    </div>
+    <div class="row" data-a="10">
+      <span class="num" aria-hidden="true">8</span>
+      <p class="def">Μικροί οικισμοί με λιγότερους κατοίκους από τις πόλεις.</p>
+      <select aria-label="Λέξη για την εξήγηση 8"><option value="">— διάλεξε λέξη —</option><option value="0">αξιοθέατα</option><option value="1">ασχολίες</option><option value="2">καιρός</option><option value="3">καλλιέργειες</option><option value="4">κλίμα</option><option value="5">οικισμοί</option><option value="6">πόλεις</option><option value="7">προϊόντα</option><option value="8">τοπική ιστορία</option><option value="9">υπηρεσίες</option><option value="10">χωριά</option></select>
+    </div>
+    <div class="row" data-a="6">
+      <span class="num" aria-hidden="true">9</span>
+      <p class="def">Μεγάλοι οικισμοί με πολλούς κατοίκους, πολλά σπίτια και πολλές υπηρεσίες.</p>
+      <select aria-label="Λέξη για την εξήγηση 9"><option value="">— διάλεξε λέξη —</option><option value="0">αξιοθέατα</option><option value="1">ασχολίες</option><option value="2">καιρός</option><option value="3">καλλιέργειες</option><option value="4">κλίμα</option><option value="5">οικισμοί</option><option value="6">πόλεις</option><option value="7">προϊόντα</option><option value="8">τοπική ιστορία</option><option value="9">υπηρεσίες</option><option value="10">χωριά</option></select>
+    </div>
+    <div class="row" data-a="1">
+      <span class="num" aria-hidden="true">10</span>
+      <p class="def">Οι δουλειές και οι δραστηριότητες με τις οποίες ασχολούνται οι άνθρωποι.</p>
+      <select aria-label="Λέξη για την εξήγηση 10"><option value="">— διάλεξε λέξη —</option><option value="0">αξιοθέατα</option><option value="1">ασχολίες</option><option value="2">καιρός</option><option value="3">καλλιέργειες</option><option value="4">κλίμα</option><option value="5">οικισμοί</option><option value="6">πόλεις</option><option value="7">προϊόντα</option><option value="8">τοπική ιστορία</option><option value="9">υπηρεσίες</option><option value="10">χωριά</option></select>
+    </div>
+    <div class="row" data-a="8">
+      <span class="num" aria-hidden="true">11</span>
+      <p class="def">Η ιστορία του τόπου μας, δηλαδή της πόλης, του χωριού ή του νομού όπου ζούμε.</p>
+      <select aria-label="Λέξη για την εξήγηση 11"><option value="">— διάλεξε λέξη —</option><option value="0">αξιοθέατα</option><option value="1">ασχολίες</option><option value="2">καιρός</option><option value="3">καλλιέργειες</option><option value="4">κλίμα</option><option value="5">οικισμοί</option><option value="6">πόλεις</option><option value="7">προϊόντα</option><option value="8">τοπική ιστορία</option><option value="9">υπηρεσίες</option><option value="10">χωριά</option></select>
+    </div>
+  <div class="actions">
+    <button type="button" class="btn check">Έλεγχος</button>
+    <button type="button" class="btn ghost show" hidden>Δείξε τις σωστές απαντήσεις</button>
+  </div>
+  <p class="fb" role="status" aria-live="polite"></p>
+</section>
+
+<section class="part optional" data-total="4" data-opt="1" aria-labelledby="pC">
+  <h2 id="pC"><span class="roman">Γ΄ Μέρος</span> Επιπλέον (για όσα έχετε διδαχτεί)</h2>
+  <p class="task">Διάβασε κάθε εξήγηση και διάλεξε τη λέξη που ταιριάζει. Κάθε λέξη ταιριάζει σε μία μόνο εξήγηση.</p>
+  
+    <div class="row" data-a="3">
+      <span class="num" aria-hidden="true">1</span>
+      <p class="def">Όταν κάποιος, π.χ. το κράτος, δίνει τα χρήματα που χρειάζονται για να γίνει ένα έργο.</p>
+      <select aria-label="Λέξη για την εξήγηση 1"><option value="">— διάλεξε λέξη —</option><option value="0">επιστήμονες - τεχνίτες - εργάτες</option><option value="1">κράτος</option><option value="2">σημαντικά έργα</option><option value="3">χρηματοδότηση</option></select>
+    </div>
+    <div class="row" data-a="2">
+      <span class="num" aria-hidden="true">2</span>
+      <p class="def">Μεγάλες κατασκευές που κάνουν τη ζωή μας πιο άνετη, π.χ. γέφυρες, λιμάνια, νοσοκομεία, πανεπιστήμια.</p>
+      <select aria-label="Λέξη για την εξήγηση 2"><option value="">— διάλεξε λέξη —</option><option value="0">επιστήμονες - τεχνίτες - εργάτες</option><option value="1">κράτος</option><option value="2">σημαντικά έργα</option><option value="3">χρηματοδότηση</option></select>
+    </div>
+    <div class="row" data-a="0">
+      <span class="num" aria-hidden="true">3</span>
+      <p class="def">Οι άνθρωποι που δουλεύουν για ένα έργο: οι επιστήμονες το μελετούν και το σχεδιάζουν, οι τεχνίτες και οι εργάτες το κατασκευάζουν.</p>
+      <select aria-label="Λέξη για την εξήγηση 3"><option value="">— διάλεξε λέξη —</option><option value="0">επιστήμονες - τεχνίτες - εργάτες</option><option value="1">κράτος</option><option value="2">σημαντικά έργα</option><option value="3">χρηματοδότηση</option></select>
+    </div>
+    <div class="row" data-a="1">
+      <span class="num" aria-hidden="true">4</span>
+      <p class="def">Η οργανωμένη κοινωνία μιας χώρας, με κυβέρνηση, νόμους και υπηρεσίες που φροντίζουν τους πολίτες.</p>
+      <select aria-label="Λέξη για την εξήγηση 4"><option value="">— διάλεξε λέξη —</option><option value="0">επιστήμονες - τεχνίτες - εργάτες</option><option value="1">κράτος</option><option value="2">σημαντικά έργα</option><option value="3">χρηματοδότηση</option></select>
+    </div>
+  <div class="actions">
+    <button type="button" class="btn check">Έλεγχος</button>
+    <button type="button" class="btn ghost show" hidden>Δείξε τις σωστές απαντήσεις</button>
+  </div>
+  <p class="fb" role="status" aria-live="polite"></p>
+</section>
+<div class="finish">
+  <button type="button" class="btn" id="checkAll">Έλεγχος όλων</button>
+  <button type="button" class="btn ghost" id="reset">Από την αρχή</button>
+</div>
+<p id="summary" role="status" aria-live="polite"></p>
+</main>
+<footer>© myspiderwebsite</footer>
+<script>
+(function(){
+  var secs = Array.prototype.slice.call(document.querySelectorAll('.part'));
+  var fillEl = document.getElementById('fill');
+  var scoreEl = document.getElementById('score');
+  var summary = document.getElementById('summary');
+  var MAIN_TOTAL = 21;
+
+  function rows(sec){ return Array.prototype.slice.call(sec.querySelectorAll('.row')); }
+  function fb(sec, cls, msg){ var f = sec.querySelector('.fb'); f.className = 'fb ' + cls; f.textContent = msg; }
+  function clearRow(r){ r.classList.remove('ok','bad','shown'); }
+  function clearSec(sec){
+    rows(sec).forEach(clearRow);
+    var f = sec.querySelector('.fb'); f.className = 'fb'; f.textContent = '';
+    sec.querySelector('.show').hidden = true;
+  }
+  function updateScore(){
+    var n = 0;
+    secs.forEach(function(s){ if (s.dataset.opt === '0') n += rows(s).filter(function(r){ return r.classList.contains('ok'); }).length; });
+    scoreEl.textContent = 'Σωστά: ' + n + ' από ' + MAIN_TOTAL;
+    fillEl.style.width = (n / MAIN_TOTAL * 100) + '%';
+    return n;
+  }
+  function check(sec){
+    var rs = rows(sec), total = rs.length, ok = 0, empty = 0, wrong = 0;
+    rs.forEach(function(r){
+      clearRow(r);
+      var v = r.querySelector('select').value;
+      if (v === '') { empty++; return; }
+      if (v === r.dataset.a) { r.classList.add('ok'); ok++; } else { r.classList.add('bad'); wrong++; }
+    });
+    var f;
+    if (ok === total) { fb(sec,'ok','Μπράβο! Σωστά όλα: ' + ok + ' από ' + total + '.'); sec.querySelector('.show').hidden = true; }
+    else if (empty === total) { fb(sec,'warn','Διάλεξε λέξεις και πάτα ξανά «Έλεγχος».'); sec.querySelector('.show').hidden = true; }
+    else {
+      var msg = 'Σωστά: ' + ok + ' από ' + total + '.';
+      if (wrong) msg += ' Ξαναδιάβασε τις εξηγήσεις που είναι με κόκκινο και δοκίμασε άλλη λέξη.';
+      if (empty) msg += ' Μένουν ' + empty + ' χωρίς απάντηση.';
+      fb(sec, wrong ? 'bad' : 'warn', msg);
+      sec.querySelector('.show').hidden = false;
+    }
+    updateScore();
+    return ok === total;
+  }
+  function showAll(sec){
+    rows(sec).forEach(function(r){ var s = r.querySelector('select'); s.value = r.dataset.a; clearRow(r); r.classList.add('shown'); });
+    fb(sec,'shown','Αυτές είναι οι σωστές απαντήσεις. Δεν μετράνε στο σκορ — δοκίμασε ξανά με το «Από την αρχή».');
+    sec.querySelector('.show').hidden = true;
+    updateScore();
+  }
+  secs.forEach(function(sec){
+    sec.querySelector('.check').addEventListener('click', function(){ check(sec); });
+    sec.querySelector('.show').addEventListener('click', function(){ showAll(sec); });
+    rows(sec).forEach(function(r){
+      r.querySelector('select').addEventListener('change', function(){ clearRow(r); updateScore(); summary.textContent = ''; });
+    });
+  });
+  document.getElementById('checkAll').addEventListener('click', function(){
+    secs.forEach(function(sec){ if (!sec.querySelector('.row.shown')) check(sec); });
+    var n = updateScore();
+    summary.textContent = (n === MAIN_TOTAL)
+      ? 'Τα κατάφερες! ' + n + ' στα ' + MAIN_TOTAL + '.'
+      : 'Σωστά: ' + n + ' από ' + MAIN_TOTAL + ' (Α΄ και Β΄ Μέρος).';
+  });
+  document.getElementById('reset').addEventListener('click', function(){
+    secs.forEach(function(sec){ rows(sec).forEach(function(r){ r.querySelector('select').value = ''; }); clearSec(sec); });
+    summary.textContent = ''; updateScore();
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
